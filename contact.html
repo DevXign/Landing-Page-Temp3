@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Void.</title>
+    <meta name="description" content="Get in touch for bold design and video editing quotes.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <div class="container nav-content">
+            <a href="index.html" class="logo">Void<span>.</span></a>
+            
+            <button class="menu-toggle" id="mobile-menu-btn">☰</button>
+            
+            <div class="nav-links" id="nav-links">
+                <a href="index.html" class="nav-item">Home</a>
+                <a href="services.html" class="nav-item">Services</a>
+                <a href="contact.html" class="nav-item active">Contact</a>
+                <a href="contact.html" class="brutalist-btn accent">Get Quotes</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header" style="background-color: var(--accent-color); color: var(--text-color);">
+        <div class="container">
+            <h1 style="color: var(--text-color);">Let's Talk<br>Business.</h1>
+            <p style="color: var(--text-color);">Ready to stand out? Send us an inquiry.</p>
+        </div>
+    </header>
+
+    <!-- Contact Section -->
+    <section class="contact-container container">
+        
+        <!-- Contact Info -->
+        <div class="contact-info">
+            <h2>Reach<br>Out.</h2>
+            <p>We typically respond within 24 hours.</p>
+            
+            <div class="contact-methods">
+                <a href="#" class="contact-method" style="text-decoration: none; color: var(--text-color);">
+                    <span style="font-size: 2rem;">💬</span> WhatsApp
+                </a>
+                <a href="#" class="contact-method" style="text-decoration: none; color: var(--text-color);">
+                    <span style="font-size: 2rem;">📸</span> Instagram
+                </a>
+                <a href="#" class="contact-method" style="text-decoration: none; color: var(--text-color);">
+                    <span style="font-size: 2rem;">📘</span> Facebook
+                </a>
+            </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form-wrapper">
+            <form class="contact-form" onsubmit="event.preventDefault(); alert('Message sent! We will get back to you soon.');">
+                <div class="form-group">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" placeholder="John Doe" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="john@example.com" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="service">Service Needed</label>
+                    <input type="text" id="service" placeholder="e.g. Logo Design Pro Tier" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Project Details</label>
+                    <textarea id="message" placeholder="Tell us about your brand and vision..." required></textarea>
+                </div>
+                
+                <button type="submit" class="brutalist-btn" style="width: 100%; border-color: var(--text-color); box-shadow: 6px 6px 0 var(--text-color);">Send Inquiry</button>
+            </form>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div>
+                <div class="footer-logo">Void<span>.</span></div>
+                <p style="margin-top: 1rem; color: var(--bg-color); max-width: 300px;">Bold designs for those who refuse to be ignored.</p>
+            </div>
+            
+            <div class="social-links">
+                <a href="#">WhatsApp</a>
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
